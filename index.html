@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GadgetHub — Phones, Tablets & iPads</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">Gadget<span>Hub</span></div>
+      <div class="tag">Pink • Purple • Black</div>
+    </div>
+
+    <nav class="main-nav">
+      <button class="nav-btn active" data-section="home">Home</button>
+      <button class="nav-btn" data-section="phones">Phones</button>
+      <button class="nav-btn" data-section="tablets">Tablets</button>
+      <button class="nav-btn" data-section="ipads">iPads</button>
+    </nav>
+
+    <div class="header-actions">
+      <div class="cart-btn" id="cartBtn">
+        🛒 <span id="cartCount">0</span>
+      </div>
+      <div class="hamburger" id="hamburger" title="Toggle nav">☰</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME -->
+    <section id="home" class="page-section active-section">
+      <div class="welcome">
+        <h1>Welcome to GadgetHub</h1>
+        <p>Your one-stop shop for sleek phones, tablets and iPads — curated just for you in stylish pink & purple.</p>
+        <div class="cta-row">
+          <a class="cta-btn" data-section-target="phones">Shop Phones</a>
+          <a class="cta-btn" data-section-target="tablets">Shop Tablets</a>
+        </div>
+      </div>
+
+      <div class="featured">
+        <h2>Featured Picks</h2>
+        <div id="featuredGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <!-- PHONES -->
+    <section id="phones" class="page-section">
+      <h2>Phones</h2>
+
+      <div class="subnav">
+        <button class="subnav-btn active" data-brand="all">All</button>
+        <button class="subnav-btn" data-brand="iphone">iPhone</button>
+        <button class="subnav-btn" data-brand="samsung">Samsung</button>
+        <button class="subnav-btn" data-brand="infinix">Infinix</button>
+        <button class="subnav-btn" data-brand="pixel">Google Pixel</button>
+        <button class="subnav-btn" data-brand="itel">Itel</button>
+      </div>
+
+      <div id="phonesGrid" class="grid"></div>
+    </section>
+
+    <!-- TABLETS -->
+    <section id="tablets" class="page-section">
+      <h2>Tablets</h2>
+      <div id="tabletsGrid" class="grid"></div>
+    </section>
+
+    <!-- IPADS -->
+    <section id="ipads" class="page-section">
+      <h2>iPads</h2>
+      <div id="ipadsGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <!-- Cart Panel -->
+  <aside id="cartPanel" class="cart-panel">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCart" class="close-cart">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-footer">
+      <div class="totals">
+        <div>Subtotal:</div>
+        <div id="cartSubtotal">₦0</div>
+      </div>
+      <div class="cart-actions">
+        <button id="clearCart" class="secondary">Clear</button>
+        <button id="checkoutBtn" class="primary">Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast (Added to cart) -->
+  <div id="toast" class="toast">Added to cart ✓</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
